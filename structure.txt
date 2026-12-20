@@ -1,0 +1,38 @@
+1. Features
+Register and manage students.
+Register companies.
+Add internship opportunities.
+Set internship positions and eligibility criteria.
+Apply students for internships.
+Prevent duplicate applications.
+Track application status.
+Update selection and rejection status.
+Record internship joining and completion dates.
+Track ongoing and completed internships.
+Search internship opportunities.
+View student application history.
+Generate internship reports.
+Export application records to CSV.
+Store information using JSON files.
+
+2. Project Structure
+Student_Internship_Manager/
+│
+├── data/
+│   ├── students.json
+│   ├── companies.json
+│   ├── internships.json
+│   └── applications.json
+│
+├── reports/
+│   └── .gitkeep
+│
+├── internship_manager/
+│   ├── __init__.py
+│   ├── storage.py
+│   └── manager.py
+│
+├── main.py
+├── requirements.txt
+├── .gitignore
+└── README.md
