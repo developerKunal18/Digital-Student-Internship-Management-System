@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+
+.venv/
+venv/
+env/
+
+.idea/
+.vscode/
+
+# Ignore personal and application records
+data/*.json
+
+# Keep the reports directory
+reports/*
+!reports/.gitkeep
